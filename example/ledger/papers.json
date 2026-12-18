@@ -1,0 +1,76 @@
+{
+ "_note": "A made-up record, to show the format. Every title, venue and date here is invented. One entry per paper, with every place it was sent.",
+ "papers": [
+  {
+   "id": "river-towns",
+   "public": "named",
+   "title": "River Towns and Sleep",
+   "journal": "Journal of Made-Up Results",
+   "doi": "10.5555/made-up.2028.001",
+   "online": "2028-03-14",
+   "legs": [
+    {
+     "venue": "Annals of Imaginary Studies",
+     "sub": "2027-10-02",
+     "dec": "2028-01-18",
+     "out": "rejected"
+    },
+    {
+     "venue": "Journal of Made-Up Results",
+     "sub": "2028-01-25",
+     "dec": "2028-03-01",
+     "out": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "night-shift",
+   "public": "named",
+   "title": "Night Shifts and Blood Pressure in Three Cities",
+   "journal": "Letters on Invented Health",
+   "doi": "10.5555/made-up.2028.002",
+   "online": "2028-09-05",
+   "legs": [
+    {
+     "venue": "Letters on Invented Health",
+     "sub": "2028-04-11",
+     "dec": "2028-06-20",
+     "out": "revise"
+    },
+    {
+     "venue": "Letters on Invented Health",
+     "sub": "2028-07-15",
+     "dec": "2028-08-22",
+     "out": "accepted"
+    }
+   ]
+  },
+  {
+   "id": "unfinished-business",
+   "public": "unnamed",
+   "title": "A Paper Still Looking for a Home",
+   "journal": null,
+   "doi": null,
+   "online": null,
+   "legs": [
+    {
+     "venue": "Quarterly Review of Nothing",
+     "sub": "2028-04-10",
+     "dec": "2028-06-02",
+     "out": "rejected"
+    },
+    {
+     "venue": "Proceedings of Nowhere",
+     "sub": "2028-07-01",
+     "dec": "2028-10-09",
+     "out": "rejected"
+    },
+    {
+     "venue": "Bulletin of Placeholder Science",
+     "sub": "2028-10-20",
+     "out": "pending"
+    }
+   ]
+  }
+ ]
+}

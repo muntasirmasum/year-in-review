@@ -1,0 +1,13 @@
+{
+ "center": {
+  "text": "[[AUTHOR: one sentence about|your work, for the middle|of the ring]]"
+ },
+ "start": {
+  "text": "Read|clockwise|from January"
+ },
+ "people": {
+  "title": "Collaborators",
+  "text": "This year’s papers, posters, and grant|proposals were written with|{students} students and {colleagues} colleagues.",
+  "key": { "colleague": "colleague", "student": "student" }
+ }
+}

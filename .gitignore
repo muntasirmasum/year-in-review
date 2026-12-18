@@ -1,0 +1,7 @@
+# everything drawn or built: made again by `node make.mjs <year>`
+out/
+# where your private record is kept, on this computer only
+local.json
+.DS_Store
+node_modules/
+__pycache__/

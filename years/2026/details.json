@@ -1,0 +1,25 @@
+{
+ "staying-put": { "title": "Does staying put protect? How length of residence shapes the neighborhood cohesion–alcohol link among adults in the United States" },
+ "weight-of-place": { "title": "“The weight of place”: Neighborhood disadvantage in adolescence and obesity trajectories into early midlife" },
+ "diminished-returns": { "title": "Diminished Returns of Neighborhood Cohesion for Self-rated Health Across Racial and Ethnic Groups Among Working-age Adults in the United States" },
+
+ "who-drinks-america-s-alcohol": { "link": ["Read it on Substack", "https://mmuntasir.substack.com/p/who-drinks-americas-alcohol"] },
+ "how-much-do-us-adults-drink": { "link": ["Read it on Substack", "https://mmuntasir.substack.com/p/how-much-do-us-adults-drink"] },
+
+ "brfssdata-0-1-0-on-cran": { "title": "brfssdata R package", "when": "Released on CRAN August 21, 2026", "link": ["See the package", "https://muntasirmasum.github.io/brfssdata/"] },
+ "grant-radar-1-0": { "title": "Grant Radar", "link": ["Open Grant Radar", "https://muntasirmasum.github.io/grant-radar/"] },
+ "course-waiver-evaluator-1-0": { "title": "Course Waiver Evaluator", "link": ["Open the evaluator", "https://muntasirmasum.github.io/course-waiver-evaluator/"] },
+
+ "ai-plus-agentic-ai-seed-grant": { "about": "Agentic AI for harmonizing BRFSS data" },
+ "ai-society-workshop-grant": {},
+ "undergraduate-research-innovation-funding": { "about": "Undergraduate research with open CDC survey data, from the Minerva Center" },
+ "ai-society-research-fellowship": {},
+ "faculty-innovation-fellowship": {},
+
+ "ualbany-ai-plus-symposium": { "about": "AI-Assisted Statistical Analysis in Graduate Education" },
+ "agentic-ai-convening": { "about": "Agentic AI for Public Health Policy Evaluation" },
+ "ai-plus-institute-convening": {},
+ "iaphs-by-a-coauthor": { "title": "IAPHS Annual Conference, by a coauthor", "about": "Sleep Duration and Cardiometabolic Risk in U.S. Adults", "when": "September 29 to October 2, 2026" },
+ "apha-by-a-coauthor": { "title": "APHA Annual Meeting, by a coauthor", "when": "November 1 to 4, 2026" },
+ "aha-scientific-sessions-two-posters": { "title": "AHA Scientific Sessions, two posters", "about": "Influence of Social Vulnerability on Cardiovascular Health in Heart Failure, and Adverse Social Determinants and Life’s Essential 8 in Heart Failure", "when": "November 6 to 9, 2026" }
+}

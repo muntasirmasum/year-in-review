@@ -1,0 +1,32 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - name: Redraw 2026 and compare it with the record
+        run: node make.mjs 2026 --all-themes && node make.mjs verify 2026
+      - name: Only the allowed fields are public
+        run: node build/check-privacy.mjs 2026
+      - name: A new year starts and draws from the made-up record
+        env:
+          YEARS: ${{ runner.temp }}/years
+          OUT: ${{ runner.temp }}/out
+          LEDGER: example/ledger
+          THROUGH: '2028-12-31'
+        run: |
+          node make.mjs new 2028
+          node build/build-public.mjs 2028
+          node make.mjs place 2028
+          node make.mjs 2028
+          node build/check-privacy.mjs 2028

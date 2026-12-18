@@ -1,0 +1,30 @@
+{
+ "center": {
+  "text": "I study who drinks, how much,|and how often, and use advanced|modeling to show how drinking,|neighborhoods, and social|disadvantage add up to|real differences in heart|health and lifespan."
+ },
+ "teaching": {
+  "title": "Teaching",
+  "text": "Four courses ran across three|terms, from statistical inference|to a PhD student seminar."
+ },
+ "newsletter": {
+  "title": "Alcohol Intelligence",
+  "text": "A newsletter on alcohol and|public health data began in|October. Its first two essays|asked who drinks America’s|alcohol, and how much US|adults drink."
+ },
+ "workshop": {
+  "text": "A workshop on teaching|regression with AI,|given on March 6"
+ },
+ "summer": {
+  "text": "Building the|brfssdata R package|and Grant Radar"
+ },
+ "start": {
+  "text": "Read|clockwise|from January"
+ },
+ "people": {
+  "title": "Collaborators",
+  "text": "This year’s papers, posters, and grant|proposals were written with|{students} students and {colleagues} colleagues.",
+  "key": {
+   "colleague": "colleague",
+   "student": "student"
+  }
+ }
+}

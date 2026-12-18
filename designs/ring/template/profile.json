@@ -1,0 +1,8 @@
+{
+ "name": "Your Name, PhD",
+ "plain": "Your Name",
+ "lines": ["Your title", "Your institution"],
+ "links": [
+  ["example.org", "https://example.org/"]
+ ]
+}

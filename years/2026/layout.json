@@ -1,0 +1,202 @@
+{
+ "design": "ring",
+ "ring": {
+  "cx": 1005,
+  "cy": 1740,
+  "r": 805
+ },
+ "title": {
+  "x": 142,
+  "y": 118,
+  "s": 2.45
+ },
+ "name": {
+  "x": 1480,
+  "y": 156
+ },
+ "plants": {
+  "staying-put": {
+   "head": [268, 985],
+   "grow": [-0.02, -1],
+   "leave": [0.3, -0.95],
+   "pull": [120, 130],
+   "fan": 310,
+   "label": [150, 722],
+   "lines": ["Does Staying", "Put Protect?"],
+   "journal": ["Alcohol and Alcoholism"],
+   "anchor": "start"
+  },
+  "weight-of-place": {
+   "head": [1582, 680],
+   "grow": [0.05, -1],
+   "leave": [0.95, 0.2],
+   "pull": [190, 190],
+   "fan": 310,
+   "label": [1772, 656],
+   "lines": ["The Weight of Place"],
+   "journal": ["Annals of Epidemiology"],
+   "anchor": "start"
+  },
+  "diminished-returns": {
+   "head": [1968, 960],
+   "grow": [0.1, -1],
+   "leave": [0.88, 0.47],
+   "pull": [200, 180],
+   "fan": 310,
+   "label": [2010, 1190],
+   "lines": ["Diminished", "Returns of", "Neighborhood", "Cohesion"],
+   "journal": ["Journal of Racial", "and Ethnic Health", "Disparities"],
+   "anchor": "start"
+  }
+ },
+ "courses": {
+  "EPI 553": [90, 88, 2, "Statistical Inference II"],
+  "EPI 501": [92, 176.5, 23, "Epidemiology I"],
+  "EPI 601": [104, 275, 4, "Epidemiologic Methods"],
+  "EPI 682": [144, 332, 1, "PhD Student Seminar"]
+ },
+ "stories": {
+  "center": [1000, 1520, "middle", 48, 64],
+  "teaching": [150, 2596, "start"],
+  "newsletter": [1722, 2590, "start"]
+ },
+ "sprouts": {
+  "UAlbany AI Plus Symposium": {
+   "e": [176, 2250],
+   "t": [150, 2364],
+   "lines": ["UAlbany", "AI Plus", "Symposium"]
+  },
+  "Agentic AI Convening": {
+   "e": [486, 892],
+   "t": [544, 814],
+   "lines": ["Agentic AI", "Convening"],
+   "c": [462, 1010]
+  },
+  "AI Plus Agentic AI Seed Grant": {
+   "e": [766, 784],
+   "t": [758, 654],
+   "at": "middle",
+   "lines": ["AI Plus Agentic", "AI Seed Grant"],
+   "c": [758, 880]
+  },
+  "AI & Society Research Fellowship": {
+   "e": [1046, 782],
+   "t": [1062, 654],
+   "at": "middle",
+   "lines": ["AI & Society", "Research Fellowship"]
+  },
+  "Faculty Innovation Fellowship": {
+   "e": [1182, 796],
+   "t": [1240, 748],
+   "lines": ["Faculty", "Innovation", "Fellowship"]
+  },
+  "brfssdata 0.1.0 on CRAN": {
+   "e": [1706, 1006],
+   "t": [1690, 874],
+   "at": "middle",
+   "lines": ["brfssdata", "R package"]
+  },
+  "IAPHS, by a coauthor": {
+   "e": [1950, 1536],
+   "t": [2012, 1530],
+   "lines": ["IAPHS,", "by a coauthor"]
+  },
+  "AI Plus Institute Convening": {
+   "e": [1990, 1830],
+   "t": [2056, 1800],
+   "lines": ["AI Plus Institute", "Convening"],
+   "c": [1958, 1930]
+  },
+  "Who Drinks America’s Alcohol?": {
+   "e": [1965, 1990],
+   "t": [2062, 1968],
+   "lines": ["Who Drinks", "America’s", "Alcohol?"]
+  },
+  "APHA, by a coauthor": {
+   "e": [1920, 2136],
+   "t": [1990, 2128],
+   "lines": ["APHA,", "by a coauthor"]
+  },
+  "AHA Scientific Sessions (two posters)": {
+   "e": [1860, 2238],
+   "t": [1932, 2234],
+   "lines": ["AHA Scientific", "Sessions, two posters"]
+  },
+  "AI & Society Workshop Grant": {
+   "e": [1816, 2334],
+   "t": [1914, 2354],
+   "lines": ["AI & Society", "Workshop Grant"]
+  },
+  "Undergraduate Research Innovation Funding": {
+   "e": [1722, 2424],
+   "t": [1796, 2472],
+   "lines": ["Undergraduate Research", "Innovation Funding"]
+  },
+  "How Much Do US Adults Drink?": {
+   "e": [1466, 2642],
+   "t": [1526, 2744],
+   "lines": ["How Much Do", "US Adults Drink?"],
+   "at": "middle"
+  },
+  "Grant Radar 1.0": {
+   "e": [1290, 2680],
+   "t": [1268, 2808],
+   "at": "middle",
+   "lines": ["Grant Radar"]
+  },
+  "Course Waiver Evaluator 1.0": {
+   "e": [1140, 2660],
+   "t": [1078, 2724],
+   "at": "end",
+   "lines": ["Course Waiver", "Evaluator"]
+  }
+ },
+ "people": {
+  "note": [150, 514, 29, 38],
+  "star": 12.5,
+  "turn": 478,
+  "key": {
+   "colleague": [530, 514],
+   "student": [712, 514]
+  },
+  "sky": [
+   [960, 494, 1390, 534],
+   [790, 546, 1390, 590],
+   [1215, 120, 1412, 462]
+  ]
+ },
+ "notes": {
+  "workshop": [
+   800,
+   2030,
+   "start",
+   [
+    [790, 2018],
+    [772, 2006],
+    [756, 1984]
+   ]
+  ],
+  "summer": [
+   1030,
+   1296,
+   "end",
+   [
+    [1042, 1352],
+    [1090, 1384],
+    [1142, 1434]
+   ]
+  ],
+  "start": [
+   974,
+   2512,
+   "start",
+   [
+    [1112, 2462],
+    [1040, 2434],
+    [962, 2456]
+   ],
+   [74, 154, 222]
+  ]
+ },
+ "skip": ["brfssdata 0.1.1", "brfssdata 0.2.0", "Faculty Innovation Fellowship kick-off"]
+}

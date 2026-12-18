@@ -1,0 +1,68 @@
+{
+ "_note": "Made up. Proposals with their outcomes, things to name on the poster, and courses. Only a funded proposal is ever named in public.",
+ "proposals": [
+  {
+   "id": "seed-grant",
+   "name": "Riverside Seed Grant",
+   "sub": "2028-01-15",
+   "dec": "2028-04-10",
+   "out": "funded"
+  },
+  {
+   "id": "big-ask",
+   "sub": "2028-02-01",
+   "dec": "2028-08-15",
+   "out": "declined"
+  },
+  {
+   "id": "second-try",
+   "sub": "2028-09-01",
+   "out": "pending"
+  }
+ ],
+ "named": [
+  {
+   "kind": "talk",
+   "date": "2028-02-09",
+   "label": "Winter Methods Seminar"
+  },
+  {
+   "kind": "software",
+   "date": "2028-05-20",
+   "label": "sleeptools 1.0"
+  },
+  {
+   "kind": "essay",
+   "date": "2028-06-18",
+   "label": "What a Night Shift Costs"
+  },
+  {
+   "kind": "fellowship",
+   "date": "2028-07-01",
+   "prec": "month",
+   "label": "Summer Writing Fellowship"
+  },
+  {
+   "kind": "conference",
+   "date": "2028-10-12",
+   "label": "Autumn Meeting, two posters"
+  },
+  {
+   "kind": "essay",
+   "date": "2028-11-03",
+   "label": "Counting Sleep"
+  }
+ ],
+ "courses": [
+  {
+   "label": "STAT 101",
+   "from": "2028-01-24",
+   "to": "2028-05-12"
+  },
+  {
+   "label": "STAT 205",
+   "from": "2028-08-28",
+   "to": "2028-12-15"
+  }
+ ]
+}

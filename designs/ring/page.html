@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1036">
+<title>{{year}}, {{name}}</title>
+<meta name="description" content="What {{plain}} published, wrote, built, and taught in {{year}}, drawn as one year.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@300..800&display=swap" rel="stylesheet">
+<script>(() => { let seen = true; try { seen = sessionStorage.getItem('year-{{year}}'); } catch {} if (!seen && !matchMedia('(prefers-reduced-motion: reduce)').matches) { const c = document.documentElement.classList; c.add('opening'); setTimeout(() => c.contains('playing') || c.remove('opening'), 9000); } })()</script>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the list</a>
+<main>
+<h1 class="vh">{{year}} in one picture, by {{name}}</h1>
+<div class="bar"><p><span class="point">Point at anything to see what it is.</span><span class="tap">Tap anything to see what it is.</span></p><button type="button" id="replay">Play the year again</button></div>
+<div id="stage"><div id="sheet">
+<!--RING-->
+<div id="cover" hidden></div>
+<!--REST-->
+<svg class="lit" viewBox="0 0 2400 3200" aria-hidden="true" focusable="false"></svg>
+<div id="hits" role="group" aria-label="Everything in the picture, in order of the year">
+<!--HITS-->
+</div>
+</div>
+<div id="card" role="dialog" hidden></div></div>
+<p id="live" class="vh" aria-live="polite"></p>
+<section id="list" tabindex="-1"><!--LIST--></section>
+</main>
+<script>
+const DATA = /*DATA*/;
+/*JS*/
+</script>
+</body>
+</html>

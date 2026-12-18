@@ -1,0 +1,10 @@
+{
+  "name": "year-in-review",
+  "private": true,
+  "description": "Code and data behind my year-in-review poster and interactive page",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node make.mjs 2026 --all-themes && node make.mjs verify 2026"
+  }
+}

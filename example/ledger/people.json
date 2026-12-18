@@ -1,0 +1,55 @@
+{
+ "_note": "Made up. One entry per person who shared a paper, poster or proposal this year. Only the two totals ever leave this file.",
+ "rule": "A person counts once, as a student or as a colleague.",
+ "people": [
+  {
+   "name": "Ada Quill",
+   "role": "student",
+   "shared": "river-towns"
+  },
+  {
+   "name": "Ben Marrow",
+   "role": "student",
+   "shared": "night-shift"
+  },
+  {
+   "name": "Imo Castellan",
+   "role": "student",
+   "shared": "Autumn Meeting"
+  },
+  {
+   "name": "Cleo Vance",
+   "role": "colleague",
+   "shared": "river-towns, night-shift"
+  },
+  {
+   "name": "Dev Okoro",
+   "role": "colleague",
+   "shared": "night-shift"
+  },
+  {
+   "name": "Eli Tranter",
+   "role": "colleague",
+   "shared": "seed-grant"
+  },
+  {
+   "name": "Noor Halloway",
+   "role": "colleague",
+   "shared": "big-ask"
+  },
+  {
+   "name": "Pia Lindqvist",
+   "role": "colleague",
+   "shared": "Autumn Meeting"
+  }
+ ],
+ "not_counted": [
+  {
+   "name": "Fay Ibsen",
+   "why": "read one draft only"
+  }
+ ],
+ "mentored_only": [
+  "Gus Lundgren"
+ ]
+}
